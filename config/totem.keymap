@@ -160,7 +160,7 @@
             bindings = <
             &kp TAB  &kp NUMBER_1  &kp NUMBER_2  &kp G      &kp U        &none  &none  &none  &none  &none
             &kp Q    &kp E         &kp R         &kp T      &kp F        &none  &none  &none  &none  &none
-&kp ESCAPE  &kp Q    &kp I         &kp R         &kp T      &kp SPACE    &none  &none  &none  &none  &none  &to 8
+&kp ESCAPE  &kp Q    &kp E         &kp R         &kp T      &kp SPACE    &none  &none  &none  &none  &none  &to 8
                                    &kp LS(T)     &kp LS(Q)  &kp LS(W)    &none  &none  &none
             >;
         };
